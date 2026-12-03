@@ -1,1 +1,1 @@
-# ziplayan-inek-privacy
+# mecato-policies
